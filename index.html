@@ -106,6 +106,18 @@
       color: var(--gold);
     }
 
+    /* Fade-in Animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
     /* Books Grid */
     .books-grid {
       display: grid;
@@ -123,8 +135,8 @@
     }
 
     .book-card:hover {
-      transform: translateY(-10px);
-      box-shadow: 0 20px 40px rgba(212,175,55,0.15);
+      transform: translateY(-12px);
+      box-shadow: 0 25px 50px rgba(212,175,55,0.18);
     }
 
     .book-cover {
@@ -168,9 +180,46 @@
       color: var(--black);
     }
 
+    /* Categories */
+    .categories {
+      background: var(--charcoal);
+    }
+
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .cat-card {
+      background: #1f1f1f;
+      padding: 2rem 1.5rem;
+      border-radius: 10px;
+      text-align: center;
+      border: 1px solid rgba(212,175,55,0.1);
+      transition: border-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .cat-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-5px);
+    }
+
+    .cat-card h3 {
+      color: var(--gold);
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .cat-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
     /* About */
     .about {
-      background: var(--charcoal);
       text-align: center;
     }
 
@@ -202,14 +251,13 @@
     </div>
   </section>
 
-  <!-- Featured Books -->
+  <!-- New Releases -->
   <section id="books">
     <div class="container">
-      <h2>Featured Collection</h2>
+      <h2 class="fade-in">New Releases</h2>
       <div class="books-grid">
 
-        <!-- Book 1 -->
-        <div class="book-card">
+        <div class="book-card fade-in">
           <img src="book1.jpg" alt="Relaxing Nature Word Search" class="book-cover" />
           <div class="book-info">
             <div class="book-category">Word Search</div>
@@ -218,8 +266,7 @@
           </div>
         </div>
 
-        <!-- Book 2 -->
-        <div class="book-card">
+        <div class="book-card fade-in">
           <img src="book2.jpg" alt="Large Print Sudoku for Seniors" class="book-cover" />
           <div class="book-info">
             <div class="book-category">Sudoku</div>
@@ -228,8 +275,7 @@
           </div>
         </div>
 
-        <!-- Book 3 -->
-        <div class="book-card">
+        <div class="book-card fade-in">
           <img src="book3.jpg" alt="Large Print Word Search for Seniors" class="book-cover" />
           <div class="book-info">
             <div class="book-category">Word Search</div>
@@ -242,18 +288,52 @@
     </div>
   </section>
 
+  <!-- Categories -->
+  <section class="categories">
+    <div class="container">
+      <h2 class="fade-in">Browse Categories</h2>
+      <div class="cat-grid">
+        <div class="cat-card fade-in">
+          <h3>Word Search</h3>
+          <p>Relaxing themed puzzles for all ages</p>
+        </div>
+        <div class="cat-card fade-in">
+          <h3>Sudoku</h3>
+          <p>Large print logic puzzles for seniors</p>
+        </div>
+        <div class="cat-card fade-in">
+          <h3>Activity Books</h3>
+          <p>More titles coming soon</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- About -->
   <section class="about">
     <div class="container">
-      <h2>About ZAZO</h2>
-      <p>ZAZO is a publishing brand focused on high-quality puzzle and activity books. Our goal is to create content that helps people relax, stay mentally sharp, and enjoy meaningful downtime.</p>
-      <p>We publish new books regularly and are expanding into digital products and tools in the future.</p>
+      <h2 class="fade-in">About ZAZO</h2>
+      <p class="fade-in">ZAZO is a publishing brand focused on high-quality puzzle and activity books. Our goal is to create content that helps people relax, stay mentally sharp, and enjoy meaningful downtime.</p>
+      <p class="fade-in">We publish new books regularly and are expanding into digital products and tools in the future.</p>
     </div>
   </section>
 
   <footer>
     <p>© 2026 ZAZO. All rights reserved.</p>
   </footer>
+
+  <script>
+    // Scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
 
 </body>
 </html>
