@@ -3,10 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ZAZO | Puzzle & Activity Books</title>
+  <title>ZAZO | Large Print Puzzle Books for Seniors & Relaxation</title>
+  <meta name="description" content="Premium large print word search and sudoku books by ZAZO. Perfect for seniors, relaxation, and mental stimulation. New puzzle books every week. Available on Amazon." />
+  <meta name="keywords" content="large print word search, sudoku for seniors, puzzle books, relaxing word search, ZAZO books, activity books for seniors" />
+  <meta name="author" content="ZAZO" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ZAZO | Premium Puzzle & Activity Books" />
+  <meta property="og:description" content="High-quality large print puzzle books designed for relaxation and mental clarity. New titles every week." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://zaz0king.io/zazo/" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "ZAZO",
+    "url": "https://zaz0king.io/zazo/",
+    "email": "zaz0yt@hotmail.com",
+    "sameAs": [
+      "https://www.instagram.com/zazoninja",
+      "https://www.facebook.com/share/1ARgmkydV4/",
+      "https://www.tiktok.com/@officialzazo0",
+      "https://youtube.com/@zazokingg"
+    ]
+  }
+  </script>
+
   <style>
     :root {
       --gold: #d4af37;
@@ -16,270 +43,116 @@
       --white: #f8f8f8;
       --muted: #a0a0a0;
     }
-
     * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: var(--black); color: var(--white); line-height: 1.6; }
 
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--black);
-      color: var(--white);
-      line-height: 1.6;
-    }
+    .hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; position: relative; overflow: hidden; background: radial-gradient(circle at center, #1a1a1a 0%, var(--black) 70%); }
+    .hero::before { content: ''; position: absolute; width: 650px; height: 650px; background: radial-gradient(circle, rgba(212,175,55,0.18) 0%, transparent 70%); animation: pulse 8s infinite ease-in-out; }
+    @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 0.55; } 50% { transform: scale(1.35); opacity: 0.25; } }
+    .hero-content { position: relative; z-index: 2; max-width: 820px; padding: 2rem; }
+    .logo { font-family: 'Playfair Display', serif; font-size: clamp(3.8rem, 9vw, 7rem); letter-spacing: 0.16em; color: var(--gold); font-weight: 700; margin-bottom: 1rem; }
+    .tagline { font-size: clamp(1.25rem, 2.6vw, 1.7rem); color: var(--gold-light); margin-bottom: 1.5rem; font-weight: 500; }
+    .subtitle { color: var(--muted); font-size: 1.08rem; max-width: 540px; margin: 0 auto 2.8rem; }
+    .cta { display: inline-block; background: var(--gold); color: var(--black); padding: 1rem 2.4rem; text-decoration: none; font-weight: 600; border-radius: 4px; transition: all 0.3s ease; }
+    .cta:hover { background: var(--gold-light); transform: translateY(-3px); }
 
-    /* Hero */
-    .hero {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-      background: radial-gradient(circle at center, #1a1a1a 0%, var(--black) 70%);
-    }
-
-    .hero::before {
-      content: '';
-      position: absolute;
-      width: 600px;
-      height: 600px;
-      background: radial-gradient(circle, rgba(212,175,55,0.15) 0%, transparent 70%);
-      animation: pulse 8s infinite ease-in-out;
-    }
-
-    @keyframes pulse {
-      0%, 100% { transform: scale(1); opacity: 0.6; }
-      50% { transform: scale(1.3); opacity: 0.3; }
-    }
-
-    .hero-content { position: relative; z-index: 2; max-width: 800px; padding: 2rem; }
-
-    .logo {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(3.5rem, 8vw, 6.5rem);
-      letter-spacing: 0.15em;
-      color: var(--gold);
-      font-weight: 700;
-      margin-bottom: 1rem;
-    }
-
-    .tagline {
-      font-size: clamp(1.2rem, 2.5vw, 1.6rem);
-      color: var(--gold-light);
-      margin-bottom: 1.5rem;
-      font-weight: 500;
-    }
-
-    .subtitle {
-      color: var(--muted);
-      font-size: 1.05rem;
-      max-width: 520px;
-      margin: 0 auto 2.5rem;
-    }
-
-    .cta {
-      display: inline-block;
-      background: var(--gold);
-      color: var(--black);
-      padding: 0.9rem 2.2rem;
-      text-decoration: none;
-      font-weight: 600;
-      border-radius: 4px;
-      transition: all 0.3s ease;
-    }
-
-    .cta:hover {
-      background: var(--gold-light);
-      transform: translateY(-2px);
-    }
-
-    /* Sections */
-    section { padding: 6rem 1.5rem; }
-
+    section { padding: 6.5rem 1.5rem; }
     .container { max-width: 1200px; margin: 0 auto; }
+    h2 { font-family: 'Playfair Display', serif; font-size: clamp(2.1rem, 4.2vw, 3rem); text-align: center; margin-bottom: 3.8rem; color: var(--gold); }
 
-    h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(2rem, 4vw, 2.8rem);
-      text-align: center;
-      margin-bottom: 3.5rem;
-      color: var(--gold);
-    }
+    .fade-in { opacity: 0; transform: translateY(35px); transition: opacity 0.9s ease, transform 0.9s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
 
-    /* Fade-in Animation */
-    .fade-in {
-      opacity: 0;
-      transform: translateY(30px);
-      transition: opacity 0.8s ease, transform 0.8s ease;
-    }
+    .books-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 2.8rem; }
+    .book-card { background: var(--charcoal); border-radius: 14px; overflow: hidden; text-align: center; border: 1px solid rgba(212,175,55,0.18); transition: transform 0.45s ease, box-shadow 0.45s ease; }
+    .book-card:hover { transform: translateY(-14px); box-shadow: 0 30px 60px rgba(212,175,55,0.22); }
+    .book-cover-link { display: block; overflow: hidden; }
+    .book-cover { width: 100%; height: 400px; object-fit: cover; background: #222; transition: transform 0.6s ease; }
+    .book-card:hover .book-cover { transform: scale(1.06); }
+    .book-info { padding: 1.6rem 1.3rem 2.2rem; }
+    .book-category { color: var(--gold); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.5rem; }
+    .book-title { font-size: 1.28rem; font-weight: 600; margin-bottom: 0.6rem; line-height: 1.35; }
+    .book-desc { color: var(--muted); font-size: 0.92rem; margin-bottom: 1.4rem; min-height: 44px; }
+    .buy-btn { display: inline-block; background: transparent; color: var(--gold); border: 1.5px solid var(--gold); padding: 0.75rem 1.9rem; text-decoration: none; font-weight: 600; border-radius: 4px; transition: all 0.3s ease; }
+    .buy-btn:hover { background: var(--gold); color: var(--black); }
 
-    .fade-in.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .why { background: var(--charcoal); }
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; max-width: 1000px; margin: 0 auto; }
+    .why-card { text-align: center; padding: 1.5rem; }
+    .why-card h3 { color: var(--gold); font-size: 1.35rem; margin-bottom: 0.7rem; }
+    .why-card p { color: #ccc; font-size: 0.98rem; }
 
-    /* Books Grid */
-    .books-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 2.5rem;
-    }
+    .categories { background: #111; }
+    .cat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.6rem; max-width: 920px; margin: 0 auto; }
+    .cat-card { background: var(--charcoal); padding: 2.2rem 1.5rem; border-radius: 12px; text-align: center; border: 1px solid rgba(212,175,55,0.12); text-decoration: none; color: inherit; transition: all 0.35s ease; }
+    .cat-card:hover { border-color: var(--gold); transform: translateY(-6px); }
+    .cat-card h3 { color: var(--gold); font-size: 1.35rem; margin-bottom: 0.5rem; }
+    .cat-card p { color: var(--muted); font-size: 0.95rem; }
 
-    .book-card {
-      background: var(--charcoal);
-      border-radius: 12px;
-      overflow: hidden;
-      text-align: center;
-      transition: transform 0.4s ease, box-shadow 0.4s ease;
-      border: 1px solid rgba(212,175,55,0.15);
-    }
+    .coming { text-align: center; background: linear-gradient(to bottom, var(--black), #111); }
+    .coming p { max-width: 620px; margin: 0 auto 1.8rem; color: #ccc; font-size: 1.08rem; }
+    .follow-btn { display: inline-block; background: var(--gold); color: var(--black); padding: 0.9rem 2.2rem; text-decoration: none; font-weight: 600; border-radius: 4px; transition: all 0.3s ease; }
+    .follow-btn:hover { background: var(--gold-light); transform: translateY(-2px); }
 
-    .book-card:hover {
-      transform: translateY(-12px);
-      box-shadow: 0 25px 50px rgba(212,175,55,0.18);
-    }
+    .about { text-align: center; }
+    .about p { max-width: 700px; margin: 0 auto 1.4rem; color: #ccc; font-size: 1.05rem; }
 
-    .book-cover {
-      width: 100%;
-      height: 380px;
-      object-fit: cover;
-      background: #222;
-    }
-
-    .book-info { padding: 1.5rem 1.2rem 2rem; }
-
-    .book-category {
-      color: var(--gold);
-      font-size: 0.8rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      margin-bottom: 0.5rem;
-    }
-
-    .book-title {
-      font-size: 1.25rem;
-      font-weight: 600;
-      margin-bottom: 1.2rem;
-      line-height: 1.4;
-    }
-
-    .buy-btn {
-      display: inline-block;
-      background: transparent;
-      color: var(--gold);
-      border: 1.5px solid var(--gold);
-      padding: 0.7rem 1.8rem;
-      text-decoration: none;
-      font-weight: 600;
-      border-radius: 4px;
-      transition: all 0.3s ease;
-    }
-
-    .buy-btn:hover {
-      background: var(--gold);
-      color: var(--black);
-    }
-
-    /* Categories */
-    .categories {
-      background: var(--charcoal);
-    }
-
-    .cat-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1.5rem;
-      max-width: 900px;
-      margin: 0 auto;
-    }
-
-    .cat-card {
-      background: #1f1f1f;
-      padding: 2rem 1.5rem;
-      border-radius: 10px;
-      text-align: center;
-      border: 1px solid rgba(212,175,55,0.1);
-      transition: border-color 0.3s ease, transform 0.3s ease;
-    }
-
-    .cat-card:hover {
-      border-color: var(--gold);
-      transform: translateY(-5px);
-    }
-
-    .cat-card h3 {
-      color: var(--gold);
-      font-size: 1.3rem;
-      margin-bottom: 0.5rem;
-    }
-
-    .cat-card p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    /* About */
-    .about {
-      text-align: center;
-    }
-
-    .about p {
-      max-width: 680px;
-      margin: 0 auto 1.5rem;
-      color: #ccc;
-      font-size: 1.05rem;
-    }
-
-    footer {
-      text-align: center;
-      padding: 3rem 1rem;
-      color: var(--muted);
-      font-size: 0.9rem;
-      border-top: 1px solid #222;
-    }
+    footer { text-align: center; padding: 3.5rem 1rem 2.5rem; color: var(--muted); font-size: 0.92rem; border-top: 1px solid #222; }
+    .socials { display: flex; justify-content: center; gap: 1.6rem; margin-bottom: 1.4rem; flex-wrap: wrap; }
+    .socials a { color: var(--gold); text-decoration: none; font-weight: 500; font-size: 0.95rem; transition: color 0.3s ease; }
+    .socials a:hover { color: var(--gold-light); }
+    .email { margin-top: 0.8rem; color: var(--gold); }
+    .email a { color: var(--gold); text-decoration: none; }
   </style>
 </head>
 <body>
 
-  <!-- Hero -->
   <section class="hero">
     <div class="hero-content">
       <div class="logo">ZAZO</div>
       <div class="tagline">Books • Puzzles • Digital Products</div>
-      <p class="subtitle">Creating books that entertain, challenge, and inspire. High-quality puzzle and activity books designed for relaxation and mental stimulation.</p>
-      <a href="#books" class="cta">Explore Books</a>
+      <p class="subtitle">Premium large-print puzzle books designed for relaxation, focus, and mental clarity. New titles every week.</p>
+      <a href="#books" class="cta">Explore the Collection</a>
     </div>
   </section>
 
-  <!-- New Releases -->
   <section id="books">
     <div class="container">
       <h2 class="fade-in">New Releases</h2>
       <div class="books-grid">
 
         <div class="book-card fade-in">
-          <img src="book1.jpg" alt="Relaxing Nature Word Search" class="book-cover" />
+          <a href="https://www.amazon.com/dp/B0HV5PQY5C" target="_blank" rel="noopener" class="book-cover-link">
+            <img src="book1.jpg" alt="Relaxing Nature Word Search Large Print Puzzle Book by ZAZO" class="book-cover" />
+          </a>
           <div class="book-info">
             <div class="book-category">Word Search</div>
             <h3 class="book-title">Relaxing Nature Word Search</h3>
+            <p class="book-desc">Calming nature-themed large print word searches. Perfect for stress relief, seniors, and quiet moments. Solutions included.</p>
             <a href="https://www.amazon.com/dp/B0HV5PQY5C" target="_blank" rel="noopener" class="buy-btn">Buy on Amazon</a>
           </div>
         </div>
 
         <div class="book-card fade-in">
-          <img src="book2.jpg" alt="Large Print Sudoku for Seniors" class="book-cover" />
+          <a href="https://www.amazon.com/dp/B0HVCWP7P8" target="_blank" rel="noopener" class="book-cover-link">
+            <img src="book2.jpg" alt="Large Print Sudoku for Seniors Puzzle Book by ZAZO" class="book-cover" />
+          </a>
           <div class="book-info">
             <div class="book-category">Sudoku</div>
             <h3 class="book-title">Large Print Sudoku for Seniors</h3>
+            <p class="book-desc">Easy-to-read large print sudoku puzzles designed for comfort and clarity. Ideal for seniors. Full solutions included.</p>
             <a href="https://www.amazon.com/dp/B0HVCWP7P8" target="_blank" rel="noopener" class="buy-btn">Buy on Amazon</a>
           </div>
         </div>
 
         <div class="book-card fade-in">
-          <img src="book3.jpg" alt="Large Print Word Search for Seniors" class="book-cover" />
+          <a href="https://www.amazon.com/dp/B0HVCVX3NJ" target="_blank" rel="noopener" class="book-cover-link">
+            <img src="book3.jpg" alt="Large Print Word Search for Seniors by ZAZO" class="book-cover" />
+          </a>
           <div class="book-info">
             <div class="book-category">Word Search</div>
             <h3 class="book-title">Large Print Word Search for Seniors</h3>
+            <p class="book-desc">Comfortable large print word search puzzles created specifically for seniors. Engaging themes with complete answer keys.</p>
             <a href="https://www.amazon.com/dp/B0HVCVX3NJ" target="_blank" rel="noopener" class="buy-btn">Buy on Amazon</a>
           </div>
         </div>
@@ -288,28 +161,54 @@
     </div>
   </section>
 
-  <!-- Categories -->
-  <section class="categories">
+  <section class="why">
     <div class="container">
-      <h2 class="fade-in">Browse Categories</h2>
-      <div class="cat-grid">
-        <div class="cat-card fade-in">
-          <h3>Word Search</h3>
-          <p>Relaxing themed puzzles for all ages</p>
+      <h2 class="fade-in">Why Choose ZAZO</h2>
+      <div class="why-grid">
+        <div class="why-card fade-in">
+          <h3>Large Print Design</h3>
+          <p>Easy-to-read grids and generous spacing, perfect for seniors and anyone who prefers comfort.</p>
         </div>
-        <div class="cat-card fade-in">
-          <h3>Sudoku</h3>
-          <p>Large print logic puzzles for seniors</p>
+        <div class="why-card fade-in">
+          <h3>Relaxing Themes</h3>
+          <p>Carefully chosen topics that help you unwind while keeping your mind gently engaged.</p>
         </div>
-        <div class="cat-card fade-in">
-          <h3>Activity Books</h3>
-          <p>More titles coming soon</p>
+        <div class="why-card fade-in">
+          <h3>Solutions Included</h3>
+          <p>Every puzzle comes with a complete answer key so you can check your work anytime.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- About -->
+  <section class="categories">
+    <div class="container">
+      <h2 class="fade-in">Browse Categories</h2>
+      <div class="cat-grid">
+        <a href="#books" class="cat-card fade-in">
+          <h3>Word Search</h3>
+          <p>Relaxing themed puzzles for all ages</p>
+        </a>
+        <a href="#books" class="cat-card fade-in">
+          <h3>Sudoku</h3>
+          <p>Large print logic puzzles for seniors</p>
+        </a>
+        <a href="#books" class="cat-card fade-in">
+          <h3>Activity Books</h3>
+          <p>More titles coming soon</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="coming" id="follow">
+    <div class="container">
+      <h2 class="fade-in">New Books Every Week</h2>
+      <p class="fade-in">We publish fresh large print puzzle and activity books regularly. Follow us to stay updated on the latest releases.</p>
+      <a href="#footer" class="follow-btn fade-in">Follow for New Books</a>
+    </div>
+  </section>
+
   <section class="about">
     <div class="container">
       <h2 class="fade-in">About ZAZO</h2>
@@ -318,20 +217,23 @@
     </div>
   </section>
 
-  <footer>
+  <footer id="footer">
+    <div class="socials">
+      <a href="https://www.instagram.com/zazoninja" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/share/1ARgmkydV4/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.tiktok.com/@officialzazo0" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://youtube.com/@zazokingg" target="_blank" rel="noopener">YouTube</a>
+    </div>
     <p>© 2026 ZAZO. All rights reserved.</p>
+    <p class="email">Contact: <a href="mailto:zaz0yt@hotmail.com">zaz0yt@hotmail.com</a></p>
   </footer>
 
   <script>
-    // Scroll animations
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
+        if (entry.isIntersecting) entry.target.classList.add('visible');
       });
-    }, { threshold: 0.15 });
-
+    }, { threshold: 0.12 });
     document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
   </script>
 
