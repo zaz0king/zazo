@@ -4,25 +4,26 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ZAZO | Large Print Puzzle Books for Seniors & Kids</title>
-  <meta name="description" content="Premium large print word search, number search, sudoku, and maze books by ZAZO. Perfect for seniors, kids, relaxation, and mental stimulation. New puzzle books every week. Available on Amazon." />
-  <meta name="keywords" content="large print word search, large print number search, sudoku for seniors, mazes for kids, puzzle books, relaxing word search, ZAZO books" />
+  <meta name="description" content="Premium large print word search, number search, sudoku, and maze books by ZAZO. Designed for seniors, kids, relaxation, and mental clarity. New titles every week. Buy on Amazon." />
+  <meta name="keywords" content="large print word search, number search for seniors, sudoku for seniors, mazes for kids, puzzle books, ZAZO" />
   <meta name="author" content="ZAZO" />
+  <link rel="canonical" href="https://zaz0king.github.io/zazo/" />
 
-  <meta property="og:title" content="ZAZO | Premium Puzzle & Activity Books" />
-  <meta property="og:description" content="High-quality large print puzzle books designed for relaxation and mental clarity. New titles every week." />
+  <meta property="og:title" content="ZAZO | Premium Large Print Puzzle Books" />
+  <meta property="og:description" content="High-quality large print puzzle and activity books. New releases every week." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://zaz0king.io/zazo/" />
+  <meta property="og:url" content="https://zaz0king.github.io/zazo/" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "ZAZO",
-    "url": "https://zaz0king.io/zazo/",
+    "url": "https://zaz0king.github.io/zazo/",
     "email": "zaz0yt@hotmail.com",
     "sameAs": [
       "https://www.instagram.com/zazoninja",
@@ -38,69 +39,64 @@
       --gold: #d4af37;
       --gold-light: #f0d78c;
       --black: #0a0a0a;
-      --charcoal: #161616;
-      --white: #f8f8f8;
-      --muted: #a0a0a0;
+      --charcoal: #141414;
+      --white: #f5f5f5;
+      --muted: #9a9a9a;
     }
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { font-family: 'Inter', sans-serif; background: var(--black); color: var(--white); line-height: 1.6; }
+    body { font-family: 'Inter', system-ui, sans-serif; background: var(--black); color: var(--white); line-height: 1.6; }
 
-    .hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; position: relative; overflow: hidden; background: radial-gradient(circle at center, #1a1a1a 0%, var(--black) 70%); }
-    .hero::before { content: ''; position: absolute; width: 650px; height: 650px; background: radial-gradient(circle, rgba(212,175,55,0.18) 0%, transparent 70%); animation: pulse 8s infinite ease-in-out; }
-    @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 0.55; } 50% { transform: scale(1.35); opacity: 0.25; } }
-    .hero-content { position: relative; z-index: 2; max-width: 820px; padding: 2rem; }
-    .logo { font-family: 'Playfair Display', serif; font-size: clamp(3.8rem, 9vw, 7rem); letter-spacing: 0.16em; color: var(--gold); font-weight: 700; margin-bottom: 1rem; }
-    .tagline { font-size: clamp(1.25rem, 2.6vw, 1.7rem); color: var(--gold-light); margin-bottom: 1.5rem; font-weight: 500; }
-    .subtitle { color: var(--muted); font-size: 1.08rem; max-width: 540px; margin: 0 auto 2.8rem; }
-    .cta { display: inline-block; background: var(--gold); color: var(--black); padding: 1rem 2.4rem; text-decoration: none; font-weight: 600; border-radius: 4px; transition: all 0.3s ease; }
-    .cta:hover { background: var(--gold-light); transform: translateY(-3px); }
+    .hero { min-height: 92vh; display: flex; align-items: center; justify-content: center; text-align: center; position: relative; background: radial-gradient(circle at 50% 40%, #1c1c1c 0%, var(--black) 65%); }
+    .hero::before { content: ''; position: absolute; width: 580px; height: 580px; background: radial-gradient(circle, rgba(212,175,55,0.16) 0%, transparent 70%); animation: pulse 9s infinite ease-in-out; }
+    @keyframes pulse { 0%,100% { transform: scale(1); opacity: .5; } 50% { transform: scale(1.3); opacity: .2; } }
+    .hero-content { position: relative; z-index: 2; max-width: 800px; padding: 2rem; }
+    .logo { font-family: 'Playfair Display', serif; font-size: clamp(3.6rem, 8.5vw, 6.5rem); letter-spacing: .15em; color: var(--gold); font-weight: 700; }
+    .tagline { font-size: clamp(1.2rem, 2.4vw, 1.6rem); color: var(--gold-light); margin: .8rem 0 1.2rem; font-weight: 500; }
+    .subtitle { color: var(--muted); max-width: 520px; margin: 0 auto 2.4rem; font-size: 1.05rem; }
+    .cta { display: inline-block; background: var(--gold); color: var(--black); padding: .95rem 2.3rem; text-decoration: none; font-weight: 600; border-radius: 4px; transition: .3s; }
+    .cta:hover { background: var(--gold-light); transform: translateY(-2px); }
 
-    section { padding: 6.5rem 1.5rem; }
-    .container { max-width: 1200px; margin: 0 auto; }
-    h2 { font-family: 'Playfair Display', serif; font-size: clamp(2.1rem, 4.2vw, 3rem); text-align: center; margin-bottom: 3.8rem; color: var(--gold); }
+    section { padding: 5.5rem 1.4rem; }
+    .container { max-width: 1180px; margin: 0 auto; }
+    h2 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4vw, 2.8rem); text-align: center; margin-bottom: 3.2rem; color: var(--gold); }
 
-    .fade-in { opacity: 0; transform: translateY(35px); transition: opacity 0.9s ease, transform 0.9s ease; }
-    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .fade-in { opacity: 0; transform: translateY(28px); transition: opacity .8s ease, transform .8s ease; }
+    .fade-in.visible { opacity: 1; transform: none; }
 
-    .books-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 2.8rem; }
-    .book-card { background: var(--charcoal); border-radius: 14px; overflow: hidden; text-align: center; border: 1px solid rgba(212,175,55,0.18); transition: transform 0.45s ease, box-shadow 0.45s ease; }
-    .book-card:hover { transform: translateY(-14px); box-shadow: 0 30px 60px rgba(212,175,55,0.22); }
-    .book-cover-link { display: block; overflow: hidden; }
-    .book-cover { width: 100%; height: 400px; object-fit: cover; background: #222; transition: transform 0.6s ease; }
-    .book-card:hover .book-cover { transform: scale(1.06); }
-    .book-info { padding: 1.6rem 1.3rem 2.2rem; }
-    .book-category { color: var(--gold); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.5rem; }
-    .book-title { font-size: 1.28rem; font-weight: 600; margin-bottom: 0.6rem; line-height: 1.35; }
-    .book-desc { color: var(--muted); font-size: 0.92rem; margin-bottom: 1.4rem; min-height: 44px; }
-    .buy-btn { display: inline-block; background: transparent; color: var(--gold); border: 1.5px solid var(--gold); padding: 0.75rem 1.9rem; text-decoration: none; font-weight: 600; border-radius: 4px; transition: all 0.3s ease; }
+    .books-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2.4rem; }
+    .book-card { background: var(--charcoal); border-radius: 12px; overflow: hidden; border: 1px solid rgba(212,175,55,.15); transition: .4s; }
+    .book-card:hover { transform: translateY(-12px); box-shadow: 0 24px 50px rgba(212,175,55,.18); }
+    .book-cover { width: 100%; height: 380px; object-fit: cover; background: #1a1a1a; transition: .5s; }
+    .book-card:hover .book-cover { transform: scale(1.05); }
+    .book-info { padding: 1.4rem 1.2rem 1.8rem; text-align: center; }
+    .book-category { color: var(--gold); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; margin-bottom: .4rem; }
+    .book-title { font-size: 1.22rem; font-weight: 600; margin-bottom: .5rem; line-height: 1.3; }
+    .book-desc { color: var(--muted); font-size: .9rem; margin-bottom: 1.2rem; }
+    .buy-btn { display: inline-block; color: var(--gold); border: 1.5px solid var(--gold); padding: .7rem 1.7rem; text-decoration: none; font-weight: 600; border-radius: 4px; transition: .3s; }
     .buy-btn:hover { background: var(--gold); color: var(--black); }
 
-    .why { background: var(--charcoal); }
-    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; max-width: 1000px; margin: 0 auto; }
-    .why-card { text-align: center; padding: 1.5rem; }
-    .why-card h3 { color: var(--gold); font-size: 1.35rem; margin-bottom: 0.7rem; }
-    .why-card p { color: #ccc; font-size: 0.98rem; }
+    .why { background: #111; }
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.8rem; max-width: 960px; margin: 0 auto; }
+    .why-card { text-align: center; padding: 1.2rem; }
+    .why-card h3 { color: var(--gold); font-size: 1.25rem; margin-bottom: .5rem; }
+    .why-card p { color: #bbb; font-size: .95rem; }
 
-    .categories { background: #111; }
-    .cat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.6rem; max-width: 1000px; margin: 0 auto; }
-    .cat-card { background: var(--charcoal); padding: 2.2rem 1.5rem; border-radius: 12px; text-align: center; border: 1px solid rgba(212,175,55,0.12); text-decoration: none; color: inherit; transition: all 0.35s ease; }
-    .cat-card:hover { border-color: var(--gold); transform: translateY(-6px); }
-    .cat-card h3 { color: var(--gold); font-size: 1.35rem; margin-bottom: 0.5rem; }
-    .cat-card p { color: var(--muted); font-size: 0.95rem; }
+    .categories { background: var(--black); }
+    .cat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.4rem; max-width: 980px; margin: 0 auto; }
+    .cat-card { background: var(--charcoal); padding: 1.8rem 1.2rem; border-radius: 10px; text-align: center; border: 1px solid rgba(212,175,55,.1); text-decoration: none; color: inherit; transition: .3s; }
+    .cat-card:hover { border-color: var(--gold); transform: translateY(-5px); }
+    .cat-card h3 { color: var(--gold); margin-bottom: .4rem; }
 
-    .coming { text-align: center; background: linear-gradient(to bottom, var(--black), #111); }
-    .coming p { max-width: 620px; margin: 0 auto 1.8rem; color: #ccc; font-size: 1.08rem; }
-    .follow-btn { display: inline-block; background: var(--gold); color: var(--black); padding: 0.9rem 2.2rem; text-decoration: none; font-weight: 600; border-radius: 4px; transition: all 0.3s ease; }
-    .follow-btn:hover { background: var(--gold-light); transform: translateY(-2px); }
+    .coming { text-align: center; background: #0e0e0e; }
+    .coming p { max-width: 580px; margin: 0 auto 1.6rem; color: #ccc; }
+    .follow-btn { display: inline-block; background: var(--gold); color: var(--black); padding: .85rem 2rem; text-decoration: none; font-weight: 600; border-radius: 4px; }
 
     .about { text-align: center; }
-    .about p { max-width: 700px; margin: 0 auto 1.4rem; color: #ccc; font-size: 1.05rem; }
+    .about p { max-width: 680px; margin: 0 auto 1.2rem; color: #ccc; }
 
-    footer { text-align: center; padding: 3.5rem 1rem 2.5rem; color: var(--muted); font-size: 0.92rem; border-top: 1px solid #222; }
-    .socials { display: flex; justify-content: center; gap: 1.6rem; margin-bottom: 1.4rem; flex-wrap: wrap; }
-    .socials a { color: var(--gold); text-decoration: none; font-weight: 500; font-size: 0.95rem; transition: color 0.3s ease; }
-    .socials a:hover { color: var(--gold-light); }
-    .email { margin-top: 0.8rem; color: var(--gold); }
+    footer { text-align: center; padding: 3rem 1rem 2rem; color: var(--muted); font-size: .9rem; border-top: 1px solid #222; }
+    .socials { display: flex; justify-content: center; gap: 1.4rem; margin-bottom: 1.2rem; flex-wrap: wrap; }
+    .socials a { color: var(--gold); text-decoration: none; font-weight: 500; }
     .email a { color: var(--gold); text-decoration: none; }
   </style>
 </head>
@@ -110,7 +106,7 @@
     <div class="hero-content">
       <div class="logo">ZAZO</div>
       <div class="tagline">Books • Puzzles • Digital Products</div>
-      <p class="subtitle">Premium large-print puzzle books designed for relaxation, focus, and mental clarity. New titles every week.</p>
+      <p class="subtitle">Premium large-print puzzle books for relaxation, focus, and mental clarity. New titles every week.</p>
       <a href="#books" class="cta">Explore the Collection</a>
     </div>
   </section>
@@ -120,65 +116,62 @@
       <h2 class="fade-in">New Releases</h2>
       <div class="books-grid">
 
-        <!-- Newest: Number Search -->
         <div class="book-card fade-in">
-          <a href="https://www.amazon.com/dp/B0HW6Z3K7W" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="book4.jpg" alt="Large Print Number Search for Seniors by ZAZO" class="book-cover" />
+          <a href="https://www.amazon.com/dp/B0HW6Z3K7W" target="_blank" rel="noopener">
+            <img src="book4.jpg" alt="Large Print Number Search for Seniors by ZAZO" class="book-cover" loading="lazy" />
           </a>
           <div class="book-info">
             <div class="book-category">Number Search</div>
             <h3 class="book-title">Large Print Number Search for Seniors</h3>
-            <p class="book-desc">100 large print number search puzzles with extra-large digits on big 8.5 x 11 inch pages. Easy to see, relaxing, and solutions included. Perfect for seniors.</p>
+            <p class="book-desc">100 large print number search puzzles with extra-large digits. Perfect for seniors. Solutions included.</p>
             <a href="https://www.amazon.com/dp/B0HW6Z3K7W" target="_blank" rel="noopener" class="buy-btn">Buy on Amazon</a>
           </div>
         </div>
 
-        <!-- Newest: Mazes for Kids -->
         <div class="book-card fade-in">
-          <a href="https://www.amazon.com/dp/B0HW2PW588" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="book5.jpg" alt="Mazes for Kids Ages 4-8 by ZAZO" class="book-cover" />
+          <a href="https://www.amazon.com/dp/B0HW2PW588" target="_blank" rel="noopener">
+            <img src="book5.jpg" alt="Mazes for Kids Ages 4-8 by ZAZO" class="book-cover" loading="lazy" />
           </a>
           <div class="book-info">
             <div class="book-category">Mazes</div>
             <h3 class="book-title">Mazes for Kids Ages 4-8</h3>
-            <p class="book-desc">100 fun mazes with big paths and thick walls, perfect for little hands. Three difficulty levels with solutions included. Great screen-free activity for kids.</p>
+            <p class="book-desc">100 fun mazes with big paths and thick walls. Three difficulty levels. Solutions included. Great for kids.</p>
             <a href="https://www.amazon.com/dp/B0HW2PW588" target="_blank" rel="noopener" class="buy-btn">Buy on Amazon</a>
           </div>
         </div>
 
-        <!-- Previous books -->
         <div class="book-card fade-in">
-          <a href="https://www.amazon.com/dp/B0HV5PQY5C" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="book1.jpg" alt="Relaxing Nature Word Search Large Print Puzzle Book by ZAZO" class="book-cover" />
+          <a href="https://www.amazon.com/dp/B0HV5PQY5C" target="_blank" rel="noopener">
+            <img src="book1.jpg" alt="Relaxing Nature Word Search by ZAZO" class="book-cover" loading="lazy" />
           </a>
           <div class="book-info">
             <div class="book-category">Word Search</div>
             <h3 class="book-title">Relaxing Nature Word Search</h3>
-            <p class="book-desc">Calming nature-themed large print word searches. Perfect for stress relief, seniors, and quiet moments. Solutions included.</p>
+            <p class="book-desc">Calming nature-themed large print word searches. Ideal for stress relief and seniors. Solutions included.</p>
             <a href="https://www.amazon.com/dp/B0HV5PQY5C" target="_blank" rel="noopener" class="buy-btn">Buy on Amazon</a>
           </div>
         </div>
 
         <div class="book-card fade-in">
-          <a href="https://www.amazon.com/dp/B0HVCWP7P8" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="book2.jpg" alt="Large Print Sudoku for Seniors Puzzle Book by ZAZO" class="book-cover" />
+          <a href="https://www.amazon.com/dp/B0HVCWP7P8" target="_blank" rel="noopener">
+            <img src="book2.jpg" alt="Large Print Sudoku for Seniors by ZAZO" class="book-cover" loading="lazy" />
           </a>
           <div class="book-info">
             <div class="book-category">Sudoku</div>
             <h3 class="book-title">Large Print Sudoku for Seniors</h3>
-            <p class="book-desc">Easy-to-read large print sudoku puzzles designed for comfort and clarity. Ideal for seniors. Full solutions included.</p>
+            <p class="book-desc">Easy-to-read large print sudoku puzzles designed for comfort. Perfect for seniors. Full solutions included.</p>
             <a href="https://www.amazon.com/dp/B0HVCWP7P8" target="_blank" rel="noopener" class="buy-btn">Buy on Amazon</a>
           </div>
         </div>
 
         <div class="book-card fade-in">
-          <a href="https://www.amazon.com/dp/B0HVCVX3NJ" target="_blank" rel="noopener" class="book-cover-link">
-            <img src="book3.jpg" alt="Large Print Word Search for Seniors by ZAZO" class="book-cover" />
+          <a href="https://www.amazon.com/dp/B0HVCVX3NJ" target="_blank" rel="noopener">
+            <img src="book3.jpg" alt="Large Print Word Search for Seniors by ZAZO" class="book-cover" loading="lazy" />
           </a>
           <div class="book-info">
             <div class="book-category">Word Search</div>
             <h3 class="book-title">Large Print Word Search for Seniors</h3>
-            <p class="book-desc">Comfortable large print word search puzzles created specifically for seniors. Engaging themes with complete answer keys.</p>
+            <p class="book-desc">Comfortable large print word search puzzles made for seniors. Engaging themes with complete answer keys.</p>
             <a href="https://www.amazon.com/dp/B0HVCVX3NJ" target="_blank" rel="noopener" class="buy-btn">Buy on Amazon</a>
           </div>
         </div>
@@ -193,15 +186,15 @@
       <div class="why-grid">
         <div class="why-card fade-in">
           <h3>Large Print Design</h3>
-          <p>Easy-to-read grids and generous spacing, perfect for seniors and anyone who prefers comfort.</p>
+          <p>Easy-to-read grids and generous spacing, ideal for seniors and comfortable reading.</p>
         </div>
         <div class="why-card fade-in">
-          <h3>Relaxing Themes</h3>
-          <p>Carefully chosen topics that help you unwind while keeping your mind gently engaged.</p>
+          <h3>Relaxing & Fun</h3>
+          <p>Themes chosen to help you unwind while keeping your mind gently active.</p>
         </div>
         <div class="why-card fade-in">
           <h3>Solutions Included</h3>
-          <p>Every puzzle comes with a complete answer key so you can check your work anytime.</p>
+          <p>Every book includes a complete answer key so you can check your progress anytime.</p>
         </div>
       </div>
     </div>
@@ -211,30 +204,18 @@
     <div class="container">
       <h2 class="fade-in">Browse Categories</h2>
       <div class="cat-grid">
-        <a href="#books" class="cat-card fade-in">
-          <h3>Word Search</h3>
-          <p>Relaxing themed puzzles for all ages</p>
-        </a>
-        <a href="#books" class="cat-card fade-in">
-          <h3>Sudoku</h3>
-          <p>Large print logic puzzles for seniors</p>
-        </a>
-        <a href="#books" class="cat-card fade-in">
-          <h3>Number Search</h3>
-          <p>Easy-to-read number puzzles</p>
-        </a>
-        <a href="#books" class="cat-card fade-in">
-          <h3>Mazes</h3>
-          <p>Fun mazes for kids ages 4-8</p>
-        </a>
+        <a href="#books" class="cat-card fade-in"><h3>Word Search</h3><p>Relaxing puzzles</p></a>
+        <a href="#books" class="cat-card fade-in"><h3>Sudoku</h3><p>Logic for seniors</p></a>
+        <a href="#books" class="cat-card fade-in"><h3>Number Search</h3><p>Easy number puzzles</p></a>
+        <a href="#books" class="cat-card fade-in"><h3>Mazes</h3><p>Fun for kids 4-8</p></a>
       </div>
     </div>
   </section>
 
-  <section class="coming" id="follow">
+  <section class="coming">
     <div class="container">
       <h2 class="fade-in">New Books Every Week</h2>
-      <p class="fade-in">We publish fresh large print puzzle and activity books regularly. Follow us to stay updated on the latest releases.</p>
+      <p class="fade-in">We publish fresh large print puzzle books regularly. Follow us to stay updated.</p>
       <a href="#footer" class="follow-btn fade-in">Follow for New Books</a>
     </div>
   </section>
@@ -260,10 +241,8 @@
 
   <script>
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add('visible');
-      });
-    }, { threshold: 0.12 });
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
     document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
   </script>
 
